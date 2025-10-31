@@ -1,0 +1,11 @@
+import imageio.v3
+
+filenames = ['1.png', '3.png', '4.png']
+images = []
+
+# Read each image
+for filename in filenames:
+    images.append(imageio.v3.imread(filename))
+
+# Save the images as a GIF
+imageio.v3.imwrite('team.gif', images, duration=200, loop=0)
